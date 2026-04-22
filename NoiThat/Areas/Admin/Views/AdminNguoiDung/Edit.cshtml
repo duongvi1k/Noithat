@@ -1,0 +1,111 @@
+﻿@model NoiThat.Models.NguoiDung
+
+@{
+    ViewData["Title"] = "Chỉnh sửa Tài khoản";
+
+    // Kiểm tra xem tài khoản đang sửa có trùng với tài khoản đang đăng nhập hay không.
+    // (Lưu ý: Nếu hệ thống của bạn lưu tên đăng nhập bằng Session thay vì Identity mặc định,
+    // bạn có thể đổi thành: bool isCurrentUser = Context.Session.GetString("Username") == Model.TenDangNhap;)
+    bool isCurrentUser = User.Identity != null && User.Identity.Name == Model.TenDangNhap;
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow border-0 mt-4 mb-5">
+            <div class="card-header bg-warning text-dark py-3">
+                <h5 class="m-0 font-weight-bold"><i class="fa-solid fa-user-pen me-2"></i>Chỉnh sửa tài khoản: @Model.TenDangNhap</h5>
+            </div>
+
+            <div class="card-body p-4">
+                <form asp-action="Edit" method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <input type="hidden" asp-for="MaNguoiDung" />
+
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold text-muted">Tên đăng nhập</label>
+                            <input asp-for="TenDangNhap" class="form-control bg-light text-muted" readonly title="Không thể thay đổi tên đăng nhập" />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold text-muted">Email</label>
+                            <input asp-for="Email" class="form-control bg-light text-muted" readonly title="Không thể thay đổi Email ở đây" />
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="HoTen" class="form-label fw-bold">Họ và Tên</label>
+                        <input asp-for="HoTen" class="form-control" placeholder="Nhập họ và tên..." />
+                        <span asp-validation-for="HoTen" class="text-danger"></span>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="SoDienThoai" class="form-label fw-bold">Số điện thoại</label>
+                            <input asp-for="SoDienThoai" class="form-control" placeholder="Nhập số điện thoại..." />
+                            <span asp-validation-for="SoDienThoai" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="MaQuyen" class="form-label fw-bold text-danger">Quyền (Vai trò)</label>
+
+                            @if (isCurrentUser)
+                            {
+                                <select class="form-select border-danger bg-light" disabled asp-for="MaQuyen" asp-items="ViewBag.MaQuyen"></select>
+                                <input type="hidden" asp-for="MaQuyen" />
+                                <small class="text-danger d-block mt-1" style="font-size: 0.85rem;">* Không thể tự thay đổi quyền của bản thân.</small>
+                            }
+                            else
+                            {
+                                <select asp-for="MaQuyen" class="form-select border-danger" asp-items="ViewBag.MaQuyen">
+                                    <option value="">-- Chọn quyền --</option>
+                                </select>
+                            }
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="DiaChi" class="form-label fw-bold">Địa chỉ</label>
+                        <input asp-for="DiaChi" class="form-control" placeholder="Nhập địa chỉ đầy đủ..." />
+                        <span asp-validation-for="DiaChi" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-4 p-3 bg-light rounded border">
+                        <label asp-for="TrangThai" class="form-label fw-bold text-primary mb-2">Trạng thái hoạt động (Mở/Khóa tài khoản)</label>
+
+                        @if (isCurrentUser)
+                        {
+                            <select class="form-select form-select-lg shadow-sm bg-light" disabled asp-for="TrangThai">
+                                <option value="true">🟢 Đang hoạt động (Cho phép đăng nhập)</option>
+                                <option value="false">🔴 Đã khóa (Cấm đăng nhập)</option>
+                            </select>
+                            <input type="hidden" asp-for="TrangThai" />
+                            <small class="text-danger d-block mt-2">* Không thể tự khóa tài khoản của chính mình.</small>
+                        }
+                        else
+                        {
+                            <select asp-for="TrangThai" class="form-select form-select-lg shadow-sm">
+                                <option value="true">🟢 Đang hoạt động (Cho phép đăng nhập)</option>
+                                <option value="false">🔴 Đã khóa (Cấm đăng nhập)</option>
+                            </select>
+                        }
+                    </div>
+
+                    <div class="d-flex justify-content-between mt-4 border-top pt-4">
+                        <a asp-action="Index" class="btn btn-secondary px-4">
+                            <i class="fa-solid fa-arrow-left me-1"></i> Quay lại
+                        </a>
+                        <button type="submit" class="btn btn-success px-4 fw-bold shadow-sm">
+                            <i class="fa-solid fa-floppy-disk me-1"></i> Lưu Thay Đổi
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

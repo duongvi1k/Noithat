@@ -1,0 +1,102 @@
+﻿@model IEnumerable<NoiThat.Models.NguoiDung>
+
+@{
+    ViewData["Title"] = "Quản lý Người Dùng";
+}
+
+<div class="card shadow mb-4 border-0">
+    <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+        <h5 class="m-0 font-weight-bold text-primary"><i class="fa-solid fa-users me-2"></i>Danh sách Tài khoản</h5>
+    </div>
+
+    <div class="card-body">
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                <i class="fa-solid fa-check-circle me-1"></i> @TempData["Success"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                <i class="fa-solid fa-triangle-exclamation me-1"></i> @TempData["Error"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle text-center">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Tên Đăng Nhập</th>
+                        <th>Họ Tên</th>
+                        <th>Ngày Tạo</th>
+                        <th>Quyền (Vai trò)</th>
+                        <th>Trạng thái</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="fw-bold">@item.TenDangNhap</td>
+                                <td class="text-start">
+                                    <div class="fw-bold">@item.HoTen</div>
+                                    <div class="small text-muted">@item.Email</div>
+                                </td>
+                                <td>@(item.NgayTao.HasValue ? item.NgayTao.Value.ToString("dd/MM/yyyy") : "")</td>
+
+                                <td>
+                                    @{
+                                        string tenQuyen = item.Quyen != null ? item.Quyen.TenQuyen : "Chưa cấp quyền";
+                                    }
+                                    @if (tenQuyen.ToLower().Contains("admin"))
+                                    {
+                                        <span class="badge bg-danger"><i class="fa-solid fa-shield-halved me-1"></i> @tenQuyen</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary"><i class="fa-solid fa-user me-1"></i> @tenQuyen</span>
+                                    }
+                                </td>
+
+                                <td>
+                                    @if (item.TrangThai == true)
+                                    {
+                                        <span class="badge bg-success">Hoạt động</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-dark">Đã khóa</span>
+                                    }
+                                </td>
+
+                                <td>
+                                    <a asp-action="Edit" asp-route-id="@item.MaNguoiDung" class="btn btn-warning btn-sm" title="Phân quyền & Chỉnh sửa">
+                                        <i class="fa-solid fa-pen-to-square"></i>
+                                    </a>
+
+                                    <form asp-action="Delete" asp-route-id="@item.MaNguoiDung" method="post" class="d-inline" onsubmit="return confirm('Bạn có chắc chắn muốn xóa tài khoản này? Khuyến nghị nên dùng tính năng Chỉnh Sửa để Khóa tài khoản thay vì xóa.');">
+                                        <button type="submit" class="btn btn-danger btn-sm" title="Xóa tài khoản">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="6" class="text-center text-muted py-4">Chưa có dữ liệu người dùng.</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

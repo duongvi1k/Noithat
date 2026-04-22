@@ -1,0 +1,12 @@
+﻿@model IEnumerable<NoiThat.Models.DanhMuc>
+
+<ul class="mega-menu-wide">
+    @foreach (var item in Model)
+    {
+        <li>
+            <a asp-controller="SanPham" asp-action="Category" asp-route-id="@item.MaDanhMuc">
+                @item.TenDanhMuc
+            </a>
+        </li>
+    }
+</ul>

@@ -1,0 +1,137 @@
+﻿@model IEnumerable<NoiThat.Models.DonHang>
+
+@{
+    ViewData["Title"] = "Quản lý Đơn hàng";
+}
+
+<div class="card shadow mb-4 border-0">
+    <div class="card-header bg-white py-3">
+        <h5 class="m-0 font-weight-bold text-primary"><i class="fa-solid fa-cart-shopping me-2"></i>Danh sách Đơn hàng</h5>
+    </div>
+
+    <div class="card-body">
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                <i class="fa-solid fa-check-circle me-1"></i> @TempData["Success"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                <i class="fa-solid fa-triangle-exclamation me-1"></i> @TempData["Error"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle text-center">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Mã ĐH</th>
+                        <th>Khách hàng</th>
+                        <th>Ngày đặt</th>
+                        <th>Tổng tiền</th>
+                        <th>Thanh toán</th>
+                        <th>Trạng thái ĐH</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="fw-bold text-primary">#@item.MaDonHang</td>
+
+                                <td class="text-start">
+                                    <i class="fa-solid fa-user me-1 text-muted"></i>
+                                    @(item.MaNguoiDungNavigation != null ? (!string.IsNullOrEmpty(item.MaNguoiDungNavigation.HoTen) ? item.MaNguoiDungNavigation.HoTen : item.MaNguoiDungNavigation.TenDangNhap) : "Khách vãng lai")
+                                </td>
+
+                                <td>@(item.NgayDat.HasValue ? item.NgayDat.Value.ToString("dd/MM/yyyy HH:mm") : "")</td>
+                                <td class="text-danger fw-bold">@item.TongTien.ToString("N0") đ</td>
+
+                                <td>
+                                    @if (item.MaTrangThaiThanhToan == 2)
+                                    {
+                                        <span class="badge bg-success"><i class="fa-solid fa-check me-1"></i>Đã TT</span>
+                                    }
+                                    else if (item.MaTrangThaiThanhToan == 3)
+                                    {
+                                        <span class="badge bg-secondary">Hoàn tiền</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-danger">Chưa TT</span>
+                                    }
+                                </td>
+
+                                <td>
+                                    @{
+                                        string tenTrangThai = item.MaTrangThaiDonHangNavigation != null ? item.MaTrangThaiDonHangNavigation.TenTrangThai : "Chưa xác định";
+                                    }
+
+                                    @if (tenTrangThai == "Chờ xử lý")
+                                    {
+                                        <span class="badge bg-warning text-dark">@tenTrangThai</span>
+                                    }
+                                    else if (tenTrangThai == "Đang giao hàng")
+                                    {
+                                        <span class="badge bg-info text-dark">@tenTrangThai</span>
+                                    }
+                                    else if (tenTrangThai == "Đã hoàn thành")
+                                    {
+                                        <span class="badge bg-success">@tenTrangThai</span>
+                                    }
+                                    else if (tenTrangThai == "Đã hủy")
+                                    {
+                                        <span class="badge bg-danger">@tenTrangThai</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">@tenTrangThai</span>
+                                    }
+                                </td>
+
+                                <td>
+                                    <a asp-action="Details" asp-route-id="@item.MaDonHang" class="btn btn-info btn-sm text-white" title="Xem chi tiết">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </a>
+
+                                    @if (tenTrangThai == "Chờ xử lý" || tenTrangThai == "Chờ xác nhận")
+                                    {
+                                        <a asp-action="MarkAsDelivered" asp-route-id="@item.MaDonHang"
+                                           class="btn btn-success btn-sm" title="Xác nhận giao thành công & Đã thanh toán"
+                                           onclick="return confirm('Xác nhận đơn hàng #@item.MaDonHang đã GIAO THÀNH CÔNG và ĐÃ THANH TOÁN?');">
+                                            <i class="fa-solid fa-check-circle"></i>
+                                        </a>
+
+                                        <a asp-action="CancelOrder" asp-route-id="@item.MaDonHang"
+                                           class="btn btn-danger btn-sm" title="Hủy đơn hàng"
+                                           onclick="return confirm('Bạn có chắc chắn muốn HỦY đơn hàng #@item.MaDonHang này?');">
+                                            <i class="fa-solid fa-ban"></i>
+                                        </a>
+                                    }
+
+                                    <a asp-action="PrintInvoice" asp-route-id="@item.MaDonHang" target="_blank" class="btn btn-secondary btn-sm" title="In hóa đơn">
+                                        <i class="fa-solid fa-print"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="7" class="text-center text-muted py-4">Chưa có đơn hàng nào.</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

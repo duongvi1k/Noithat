@@ -1,0 +1,73 @@
+﻿@model IEnumerable<NoiThat.Models.DonHang>
+@{
+    ViewData["Title"] = "Đơn mua của tôi";
+}
+
+<div class="container my-5">
+    <h3 class="fw-bold mb-4"><i class="fa-solid fa-bag-shopping me-2 text-danger"></i> Đơn mua của tôi</h3>
+
+    <div class="card border-0 shadow-sm">
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th class="ps-4">Mã đơn</th>
+                            <th>Ngày đặt</th>
+                            <th>Tổng tiền</th>
+                            <th>Thanh toán</th>
+                            <th>Trạng thái ĐH</th>
+                            <th class="text-end pe-4">Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (!Model.Any())
+                        {
+                            <tr>
+                                <td colspan="6" class="text-center py-5 text-muted">
+                                    Bạn chưa có đơn hàng nào. <a href="/" class="text-primary">Mua sắm ngay!</a>
+                                </td>
+                            </tr>
+                        }
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="ps-4 fw-bold">#@item.MaDonHang</td>
+                                <td>@item.NgayDat?.ToString("dd/MM/yyyy HH:mm")</td>
+                                <td class="text-danger fw-bold">@item.TongTien.ToString("N0")đ</td>
+
+                                <td>
+                                    @if (item.MaTrangThaiThanhToan == 2)
+                                    {
+                                        <span class="badge bg-success"><i class="fa-solid fa-check me-1"></i>Đã TT</span>
+                                    }
+                                    else if (item.MaTrangThaiThanhToan == 3)
+                                    {
+                                        <span class="badge bg-secondary">Hoàn tiền</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-danger">Chưa TT</span>
+                                    }
+                                </td>
+
+                                <td>
+                                    <span class="badge rounded-pill
+                                        @(item.MaTrangThaiDonHang == 1 ? "bg-warning text-dark" :
+                                          item.MaTrangThaiDonHang == 4 ? "bg-success" : "bg-info")">
+                                        @item.MaTrangThaiDonHangNavigation?.TenTrangThai
+                                    </span>
+                                </td>
+                                <td class="text-end pe-4">
+                                    <a asp-action="OrderDetail" asp-route-id="@item.MaDonHang" class="btn btn-sm btn-outline-dark">
+                                        Xem chi tiết
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

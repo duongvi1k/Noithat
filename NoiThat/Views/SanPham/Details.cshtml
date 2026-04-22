@@ -1,0 +1,139 @@
+﻿@model NoiThat.Models.SanPham
+
+@{
+    ViewData["Title"] = Model.TenSanPham;
+}
+
+<div class="container my-5 product-details-side">
+    <div class="row">
+        <div class="col-md-7 mb-4">
+            <div class="border p-2 shadow-sm rounded">
+                <img src="~/images/@Model.HinhAnh" class="img-fluid w-100" alt="@Model.TenSanPham"
+                     onerror="this.src='https://picsum.photos/800/600'" style="object-fit: contain; max-height: 500px;">
+            </div>
+        </div>
+
+        <div class="col-md-5 ps-md-5">
+            <h2 class="fw-bold mb-3" style="color: #333; font-size: 2.2rem;">@Model.TenSanPham</h2>
+
+            <div class="mb-4">
+                <span class="text-danger fw-bold fs-2">@Model.Gia.ToString("#,##0") VND</span>
+            </div>
+
+            <div class="product-specs mb-4" style="line-height: 2;">
+                <p class="mb-1"><strong>Kích thước:</strong> @Model.KichThuoc</p>
+                <p class="mb-1"><strong>Chất liệu:</strong> @Model.ChatLieu</p>
+            </div>
+
+            <hr />
+
+            @if (Model.TrangThai == true)
+            {
+                <form asp-controller="Cart" asp-action="AddToCart" method="post" class="d-flex align-items-center gap-3 mt-4">
+                    <input type="hidden" name="productId" value="@Model.MaSanPham" />
+
+                    <div class="input-group quantity-selector" style="width: 130px;">
+                        <button class="btn btn-outline-secondary" type="button" onclick="var q = document.getElementById('txtQuantity'); if(q.value>1) q.value--;">-</button>
+                        <input type="number" id="txtQuantity" name="quantity" value="1" class="form-control text-center bg-light" readonly>
+                        <button class="btn btn-outline-secondary" type="button" onclick="var q = document.getElementById('txtQuantity'); q.value++;">+</button>
+                    </div>
+
+                    <button type="submit" class="btn btn-dark px-4 py-2 text-uppercase fw-bold shadow-sm">
+                        Thêm vào giỏ
+                    </button>
+
+                    <button type="button" onclick="buyNow()" class="btn btn-danger px-4 py-2 text-uppercase fw-bold shadow-sm">
+                        Mua ngay
+                    </button>
+                </form>
+            }
+            else
+            {
+                <div class="alert alert-warning mt-4 fw-bold" role="alert" style="display: inline-block;">
+                    Sản phẩm này hiện đang tạm ngưng bán.
+                </div>
+            }
+
+            <div class="mt-5 description-side">
+                <h4 class="fw-bold text-uppercase border-bottom pb-2 mb-3" style="color: #3b6b85;">Mô tả sản phẩm</h4>
+                <div class="description-text text-muted" style="line-height: 1.8; font-size: 1.05rem;">
+                    @if (Model.DanhMuc != null)
+                    {
+                        @Html.Raw(Model.DanhMuc.MoTa)
+                    }
+                    else
+                    {
+                        <p>Thông tin mô tả đang được cập nhật...</p>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container my-5 related-products-side">
+    <h3 class="fw-bold text-uppercase border-bottom pb-2 mb-4" style="color: #3b6b85;">
+        Sản phẩm có liên quan
+    </h3>
+
+    @{
+        var relatedProducts = ViewBag.SanPhamsLienQuan as List<NoiThat.Models.SanPham>;
+    }
+
+    @if (relatedProducts != null && relatedProducts.Any())
+    {
+        <div class="row">
+            @foreach (var item in relatedProducts)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="product-card h-100 transition-hover">
+                        <a asp-controller="SanPham" asp-action="Details" asp-route-id="@item.MaSanPham">
+                            <div class="product-img">
+                                <img src="~/images/@item.HinhAnh" alt="@item.TenSanPham"
+                                     onerror="this.src='https://picsum.photos/300/300'" class="img-fluid">
+                            </div>
+                        </a>
+
+                        <div class="product-info p-3 border-top">
+                            <a asp-controller="SanPham" asp-action="Details" asp-route-id="@item.MaSanPham" style="text-decoration: none; color: inherit;">
+                                <h5 class="mb-2">@item.TenSanPham</h5>
+                            </a>
+
+                            <p class="price text-danger fw-bold mb-3">@item.Gia.ToString("#,##0") VNĐ</p>
+
+                            <a asp-controller="SanPham" asp-action="Details" asp-route-id="@item.MaSanPham" class="btn btn-outline-dark btn-sm w-100">
+                                Xem chi tiết
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-light text-center text-muted border" role="alert">
+            Hiện tại không có sản phẩm nào khác cùng danh mục này.
+        </div>
+    }
+</div>
+
+<style>
+    .transition-hover {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .transition-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        }
+</style>
+
+<script>
+    function buyNow() {
+        // Lấy số lượng từ ô input
+        var quantity = document.getElementById('txtQuantity').value;
+        // Chuyển hướng thẳng sang trang Thanh toán kèm ID và Số lượng
+        window.location.href = '/Checkout/Index?buyNowProductId=@Model.MaSanPham&buyNowQuantity=' + quantity;
+    }
+</script>

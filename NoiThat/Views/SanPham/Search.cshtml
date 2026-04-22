@@ -1,0 +1,46 @@
+﻿@model IEnumerable<NoiThat.Models.SanPham>
+@{
+    ViewData["Title"] = "Kết quả tìm kiếm";
+}
+
+<div class="container mt-5" style="min-height: 50vh;">
+    <h3 class="mb-4">Kết quả tìm kiếm cho từ khóa: <span style="color: #f06428;">"@ViewBag.Keyword"</span></h3>
+
+    <div class="row">
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var sp in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="product-card h-100">
+                        <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham">
+                            <div class="product-img">
+                                <img src="~/images/@sp.HinhAnh" alt="@sp.TenSanPham" onerror="this.src='https://picsum.photos/300/300'">
+                            </div>
+                        </a>
+
+                        <div class="product-info">
+                            <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham" style="text-decoration: none; color: inherit;">
+                                <h3>@sp.TenSanPham</h3>
+                            </a>
+
+                            <p class="price">@sp.Gia.ToString("#,##0") VNĐ</p>
+
+                            <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham" class="btn-buy">
+                                Xem chi tiết
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12 text-center py-5">
+                <i class="fa-solid fa-box-open fa-3x mb-3" style="color: #ccc;"></i>
+                <h4 class="text-muted">Rất tiếc, không tìm thấy sản phẩm nào phù hợp với "@ViewBag.Keyword"!</h4>
+                <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary mt-3">Quay lại trang chủ</a>
+            </div>
+        }
+    </div>
+</div>

@@ -1,0 +1,135 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+
+    // Ép kiểu dữ liệu từ ViewBag sang Danh sách sản phẩm để chạy vòng lặp
+    var sanPhamMoiNhat = ViewBag.SanPhamMoiNhat as IEnumerable<NoiThat.Models.SanPham>;
+    var sanPhamNoiBat = ViewBag.SanPhamNoiBat as IEnumerable<NoiThat.Models.SanPham>;
+}
+
+<section class="hero-slider-full">
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <img src="~/images/slide1.jpg" alt="Banner 1">
+                <div class="slider-content">
+                    <h2>BỘ SƯU TẬP NỘI THẤT 2026</h2>
+                    <p>Giảm giá lên đến 50% cho các mặt hàng nổi bật nhất.</p>
+                    <a href="#san-pham" class="btn-mua-ngay">MUA NGAY</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <img src="~/images/slide2.jpg" alt="Banner 2">
+                <div class="slider-content">
+                    <h2>KHÔNG GIAN SỐNG HOÀN MỸ</h2>
+                    <p>Kiến tạo đẳng cấp cho ngôi nhà của bạn.</p>
+                    <a href="#san-pham" class="btn-mua-ngay">KHÁM PHÁ</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <img src="~/images/slide3.jpg" alt="Banner 3">
+                <div class="slider-content">
+                    <h2>NỘI THẤT HIỆN ĐẠI</h2>
+                    <p>Định hình phong cách, dẫn đầu xu hướng.</p>
+                    <a href="#san-pham" class="btn-mua-ngay">XEM CHI TIẾT</a>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <img src="~/images/slide4.jpg" alt="Banner 4">
+                <div class="slider-content">
+                    <h2>ƯU ĐÃI ĐỘC QUYỀN</h2>
+                    <p>Đăng nhập ngay để nhận vô vàn ưu đãi.</p>
+                    <a href="/Account/Login" class="btn-mua-ngay">ĐĂNG NHẬP</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+    </div>
+</section>
+
+<div class="home-content mt-5 container">
+    <h2 class="text-center mb-4" style="color: #f06428; font-weight: bold;">Sản phẩm mới nhất</h2>
+
+    <div class="row">
+        @if (sanPhamMoiNhat != null && sanPhamMoiNhat.Any())
+        {
+            @foreach (var sp in sanPhamMoiNhat)
+            {
+                <div class="col-md-3 mb-4">
+                    <div class="product-card h-100">
+                        <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham">
+                            <div class="product-img">
+                                <img src="~/images/@sp.HinhAnh" alt="@sp.TenSanPham" onerror="this.src='https://picsum.photos/300/300'">
+                            </div>
+                        </a>
+
+                        <div class="product-info">
+                            <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham" style="text-decoration: none; color: inherit;">
+                                <h3>@sp.TenSanPham</h3>
+                            </a>
+                            <p class="price">@sp.Gia.ToString("#,##0") VNĐ</p>
+                            <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham" class="btn-buy">Xem chi tiết</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+    </div>
+</div>
+
+<div class="home-content mt-5 container mb-5">
+    <h2 class="text-center mb-4" style="color: #f06428; font-weight: bold;">Sản phẩm nổi bật</h2>
+
+    <div class="row">
+        @if (sanPhamNoiBat != null && sanPhamNoiBat.Any())
+        {
+            @foreach (var sp in sanPhamNoiBat)
+            {
+                <div class="col-md-3 mb-4">
+                    <div class="product-card h-100">
+                        <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham">
+                            <div class="product-img">
+                                <img src="~/images/@sp.HinhAnh" alt="@sp.TenSanPham" onerror="this.src='https://picsum.photos/300/300'">
+                            </div>
+                        </a>
+
+                        <div class="product-info">
+                            <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham" style="text-decoration: none; color: inherit;">
+                                <h3>@sp.TenSanPham</h3>
+                            </a>
+                            <p class="price">@sp.Gia.ToString("#,##0") VNĐ</p>
+                            <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham" class="btn-buy">Xem chi tiết</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            spaceBetween: 30,
+            centeredSlides: true,
+            loop: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+}

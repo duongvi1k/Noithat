@@ -1,0 +1,48 @@
+﻿@model IEnumerable<NoiThat.Models.SanPham>
+
+@{
+    ViewData["Title"] = ViewBag.CategoryName;
+}
+
+<div class="home-content mt-5 container" style="margin-bottom: 50px;">
+    <h2 class="mb-4" style="color: #3b6b85; font-weight: bold;">
+        Danh mục: <span style="color: #f06428;">@ViewBag.CategoryName</span>
+    </h2>
+
+    <div class="row">
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var sp in Model)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="product-card h-100">
+                        <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham">
+                            <div class="product-img">
+                                <img src="~/images/@sp.HinhAnh" alt="@sp.TenSanPham" onerror="this.src='https://picsum.photos/300/300'">
+                            </div>
+                        </a>
+
+                        <div class="product-info">
+                            <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham" style="text-decoration: none; color: inherit;">
+                                <h3>@sp.TenSanPham</h3>
+                            </a>
+
+                            <p class="price">@sp.Gia.ToString("#,##0") VNĐ</p>
+
+                            <a asp-controller="SanPham" asp-action="Details" asp-route-id="@sp.MaSanPham" class="btn-buy text-center d-block" style="text-decoration: none;">
+                                Xem chi tiết
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12 text-center py-5">
+                <p>Hiện chưa có sản phẩm nào trong danh mục này.</p>
+                <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary">Quay lại trang chủ</a>
+            </div>
+        }
+    </div>
+</div>

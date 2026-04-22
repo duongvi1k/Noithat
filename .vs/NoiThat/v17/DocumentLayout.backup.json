@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\USE\\DamMay\\NoiThat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\areas\\admin\\controllers\\adminsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\areas\\admin\\controllers\\adminsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\areas\\admin\\controllers\\adminnguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\areas\\admin\\controllers\\adminnguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\areas\\admin\\controllers\\admindonhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\areas\\admin\\controllers\\admindonhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\areas\\admin\\controllers\\admindanhmuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\areas\\admin\\controllers\\admindanhmuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\areas\\admin\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\areas\\admin\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|d:\\use\\dammay\\noithat\\noithat\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23B87D81-31E5-49D9-A87F-63418D466AA1}|NoiThat\\NoiThat.csproj|solutionrelative:noithat\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminSanPhamController.cs",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Areas\\Admin\\Controllers\\AdminSanPhamController.cs",
+              "RelativeDocumentMoniker": "NoiThat\\Areas\\Admin\\Controllers\\AdminSanPhamController.cs",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Areas\\Admin\\Controllers\\AdminSanPhamController.cs",
+              "RelativeToolTip": "NoiThat\\Areas\\Admin\\Controllers\\AdminSanPhamController.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAuwJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:57:06.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminNguoiDungController.cs",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Areas\\Admin\\Controllers\\AdminNguoiDungController.cs",
+              "RelativeDocumentMoniker": "NoiThat\\Areas\\Admin\\Controllers\\AdminNguoiDungController.cs",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Areas\\Admin\\Controllers\\AdminNguoiDungController.cs",
+              "RelativeToolTip": "NoiThat\\Areas\\Admin\\Controllers\\AdminNguoiDungController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:54:21.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminDonHangController.cs",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Areas\\Admin\\Controllers\\AdminDonHangController.cs",
+              "RelativeDocumentMoniker": "NoiThat\\Areas\\Admin\\Controllers\\AdminDonHangController.cs",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Areas\\Admin\\Controllers\\AdminDonHangController.cs",
+              "RelativeToolTip": "NoiThat\\Areas\\Admin\\Controllers\\AdminDonHangController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:51:08.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminDanhMucController.cs",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Areas\\Admin\\Controllers\\AdminDanhMucController.cs",
+              "RelativeDocumentMoniker": "NoiThat\\Areas\\Admin\\Controllers\\AdminDanhMucController.cs",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Areas\\Admin\\Controllers\\AdminDanhMucController.cs",
+              "RelativeToolTip": "NoiThat\\Areas\\Admin\\Controllers\\AdminDanhMucController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAwF4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:46:27.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\appsettings.json",
+              "RelativeDocumentMoniker": "NoiThat\\appsettings.json",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\appsettings.json",
+              "RelativeToolTip": "NoiThat\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-18T06:30:20.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "NoiThat\\Controllers\\CheckoutController.cs",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "NoiThat\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:33:43.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "NoiThat\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "NoiThat\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:45:21.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "NoiThat\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "NoiThat\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAEsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T12:42:47.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "NoiThat\\Controllers\\SanPhamController.cs",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "NoiThat\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:14:35.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "NoiThat\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "NoiThat\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:12:48.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "NoiThat\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Controllers\\CartController.cs",
+              "RelativeToolTip": "NoiThat\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAAAGQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:59:29.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "NoiThat\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "NoiThat\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAQwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:58:27.027Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

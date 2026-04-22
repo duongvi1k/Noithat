@@ -1,0 +1,231 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Shop</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+
+
+    
+</head>
+<body>
+
+    <header>
+        <div class="top-header container">
+            <div class="logo">
+                <a asp-controller="Home" asp-action="Index">Noithat<span style="color:#f06428;">.</span></a>
+            </div>
+
+            <div class="header-right d-flex align-items-center gap-4">
+
+                @if (User.Identity.IsAuthenticated)
+                {
+                    
+                    var hoTen = User.FindFirst("HoTen")?.Value ?? User.Identity.Name;
+
+                    <div class="dropdown">
+                        <a href="#" class="action-item text-decoration-none d-flex align-items-center" data-bs-toggle="dropdown" aria-expanded="false" style="color: inherit;">
+                            <i class="fa-regular fa-user me-2" style="font-size: 24px;"></i>
+                            <div class="action-text text-start">
+                                <span style="font-size: 13px; color: #a0a0a0;">Tài khoản của</span><br />
+                                @* Hiển thị HoTen thay vì Identity.Name *@
+                                <strong class="text-uppercase" style="font-size: 15px;">@hoTen</strong> <i class="fa-solid fa-angle-down" style="font-size:12px;"></i>
+                            </div>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0 mt-2">
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <li>
+                                    <a class="dropdown-item fw-bold text-danger"
+                                       asp-area="Admin"
+                                       asp-controller="Admin"
+                                       asp-action="Index">
+                                        Vào Trang Quản Trị
+                                    </a>
+                                </li>
+                                <li><hr class="dropdown-divider"></li>
+                            }
+                            <li><a class="dropdown-item" asp-controller="Account" asp-action="Profile">Thông tin tài khoản</a></li>
+                            <li><a class="dropdown-item" asp-controller="Account" asp-action="Orders">Đơn mua</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-danger" asp-controller="Account" asp-action="Logout">Đăng xuất</a></li>
+                        </ul>
+                    </div>
+                }
+                else
+                {
+                    <a asp-controller="Account" asp-action="Login" class="action-item text-decoration-none d-flex align-items-center" style="color: inherit;">
+                        <i class="fa-regular fa-user me-2" style="font-size: 24px;"></i>
+                        <div class="action-text text-start">
+                            <strong style="font-size: 15px;">Đăng nhập / Đăng ký</strong><br />
+                            <span style="font-size: 13px; color: #a0a0a0;">Tài khoản của tôi <i class="fa-solid fa-angle-down" style="font-size:10px;"></i></span>
+                        </div>
+                    </a>
+                }
+
+                <a asp-controller="Cart" asp-action="Index" class="cart-wrap action-item text-decoration-none d-flex align-items-center" style="color: inherit;" title="Giỏ hàng">
+                    <div class="position-relative">
+                        <i class="fa-solid fa-cart-shopping" style="font-size: 24px;"></i>
+
+                        
+                        @await Component.InvokeAsync("CartCount")
+                    </div>
+                </a>
+
+            </div>
+        </div>
+
+        <nav class="main-nav mt-3">
+            <div class="container nav-wrapper">
+                <ul>
+                    <li class="has-dropdown">
+                        <a href="#">SẢN PHẨM <i class="fa-solid fa-angle-down"></i></a>
+                        @await Component.InvokeAsync("MenuDanhMuc")
+                    </li>
+                    <li><a href="#">KHUYẾN MÃI</a></li>
+                    <li><a href="#">TIN TỨC</a></li>
+                    <li><a href="#">VỀ CHÚNG TÔI</a></li>
+                </ul>
+
+                <div class="search-box">
+                    <form asp-controller="SanPham" asp-action="Search" class="form-search">
+                        <input type="text" name="keyword" class="search-input" placeholder="Tìm kiếm sản phẩm" autocomplete="off" />
+                        <button type="submit" class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer mt-5">
+
+
+        <div class="footer-highlight">
+            <div class="container d-flex flex-wrap justify-content-around align-items-center gap-3 py-3">
+                <div class="fh-item">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <span>Giao hàng toàn quốc</span>
+                </div>
+                <div class="fh-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Bảo hành chính hãng</span>
+                </div>
+                <div class="fh-item">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    <span>Đổi trả trong 30 ngày</span>
+                </div>
+                <div class="fh-item">
+                    <i class="fa-solid fa-headset"></i>
+                    <span>Hỗ trợ 24/7</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nội dung chính footer -->
+        <div class="footer-main">
+            <div class="container">
+                <div class="row gy-5">
+
+
+                    <div class="col-lg-4 col-md-6">
+                        <a asp-controller="Home" asp-action="Index" class="footer-logo">
+                            Noithat<span>.</span>
+                        </a>
+                        <p class="footer-desc">
+                            Không gian sống đẳng cấp — nội thất chất lượng cao được chọn lọc kỹ càng,
+                            mang vẻ đẹp tinh tế đến từng góc nhà Việt.
+                        </p>
+                        <div class="footer-socials">
+                            <a asp-controller="Home" asp-action="Index" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a asp-controller="Home" asp-action="Index" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a asp-controller="Home" asp-action="Index" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a asp-controller="Home" asp-action="Index" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h6 class="footer-heading">Sản phẩm</h6>
+                        <ul class="footer-links">
+                            <li><a asp-controller="Home" asp-action="Index">Phòng khách</a></li>
+                            <li><a asp-controller="Home" asp-action="Index">Phòng ngủ</a></li>
+                            <li><a asp-controller="Home" asp-action="Index">Phòng bếp</a></li>
+                            <li><a asp-controller="Home" asp-action="Index">Phòng làm việc</a></li>
+                            <li><a asp-controller="Home" asp-action="Index">Ngoài trời</a></li>
+                            <li><a asp-controller="Home" asp-action="Index">Trang trí</a></li>
+                        </ul>
+                    </div>
+
+
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h6 class="footer-heading">Hỗ trợ</h6>
+                        <ul class="footer-links">
+                            <li><a asp-controller="Home" asp-action="Index">Hướng dẫn mua hàng</a></li>
+                            <li><a asp-controller="Home" asp-action="Index">Chính sách đổi trả</a></li>
+                            <li><a asp-controller="Home" asp-action="Index">Chính sách bảo hành</a></li>
+                            <li><a asp-controller="Home" asp-action="Index">Vận chuyển & lắp đặt</a></li>
+                            <li><a asp-controller="Home" asp-action="Index">Câu hỏi thường gặp</a></li>
+                        </ul>
+                    </div>
+
+
+                    <div class="col-lg-4 col-md-6">
+                        <h6 class="footer-heading">Liên hệ</h6>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>123 Đường Nội Thất, Quận 1, TP. Hồ Chí Minh</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-phone"></i>
+                                <span>1800 1234 &nbsp;(Miễn phí · 8:00 – 21:00)</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>hotro@@noithat.vn</span>
+                            </li>
+                        </ul>
+
+                        <div class="footer-newsletter">
+                            <p>Nhận ưu đãi mới nhất qua email:</p>
+                            <div class="newsletter-row">
+                                <input type="email" placeholder="Nhập email của bạn..." />
+                                <button type="button">Đăng ký</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <p>© 2026 Nội Thất Việt. Tất cả quyền được bảo lưu.</p>
+                <div class="footer-bottom-links">
+                    <a asp-controller="Home" asp-action="Index">Điều khoản sử dụng</a>
+                    <a asp-controller="Home" asp-action="Index">Chính sách bảo mật</a>
+                    <a asp-controller="Home" asp-action="Index">Sơ đồ trang</a>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

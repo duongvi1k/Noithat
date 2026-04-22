@@ -1,0 +1,881 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\obj\\Release\\net9.0\\scopedcss\\projectbundle\\NoiThat.bundle.scp.css",
+      "PackagePath": "staticwebassets\\NoiThat.pwzr5k10qm.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\css\\admin.css",
+      "PackagePath": "staticwebassets\\css\\admin.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban1.jpg",
+      "PackagePath": "staticwebassets\\images\\ban1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\ban1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban1_2.jpg",
+      "PackagePath": "staticwebassets\\images\\ban1_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban2.jpg",
+      "PackagePath": "staticwebassets\\images\\ban2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban2_1.jpg",
+      "PackagePath": "staticwebassets\\images\\ban2_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban3.jpg",
+      "PackagePath": "staticwebassets\\images\\ban3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban3_1.jpg",
+      "PackagePath": "staticwebassets\\images\\ban3_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban3_2.jpg",
+      "PackagePath": "staticwebassets\\images\\ban3_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban4.jpg",
+      "PackagePath": "staticwebassets\\images\\ban4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban4_1.jpg",
+      "PackagePath": "staticwebassets\\images\\ban4_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban5.jpg",
+      "PackagePath": "staticwebassets\\images\\ban5.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban5_1.jpg",
+      "PackagePath": "staticwebassets\\images\\ban5_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ban5_2.jpg",
+      "PackagePath": "staticwebassets\\images\\ban5_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan1.jpg",
+      "PackagePath": "staticwebassets\\images\\banan1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\banan1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan1_2.jpg",
+      "PackagePath": "staticwebassets\\images\\banan1_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan2.jpg",
+      "PackagePath": "staticwebassets\\images\\banan2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan2_1.jpg",
+      "PackagePath": "staticwebassets\\images\\banan2_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan3.jpg",
+      "PackagePath": "staticwebassets\\images\\banan3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan3_1.jpg",
+      "PackagePath": "staticwebassets\\images\\banan3_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan3_2.jpg",
+      "PackagePath": "staticwebassets\\images\\banan3_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan4.jpg",
+      "PackagePath": "staticwebassets\\images\\banan4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan4_1.jpg",
+      "PackagePath": "staticwebassets\\images\\banan4_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan4_2.jpg",
+      "PackagePath": "staticwebassets\\images\\banan4_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan5.jpg",
+      "PackagePath": "staticwebassets\\images\\banan5.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan5_1.jpg",
+      "PackagePath": "staticwebassets\\images\\banan5_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\banan5_2.jpg",
+      "PackagePath": "staticwebassets\\images\\banan5_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\cakeo4.jfif",
+      "PackagePath": "staticwebassets\\images\\cakeo4.jfif"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\den1.jpg",
+      "PackagePath": "staticwebassets\\images\\den1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\den1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\den1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\den2.jpg",
+      "PackagePath": "staticwebassets\\images\\den2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\den3.jpg",
+      "PackagePath": "staticwebassets\\images\\den3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\den4.jpg",
+      "PackagePath": "staticwebassets\\images\\den4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\den4_1.jpg",
+      "PackagePath": "staticwebassets\\images\\den4_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\den4_2.jpg",
+      "PackagePath": "staticwebassets\\images\\den4_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\den5.jpg",
+      "PackagePath": "staticwebassets\\images\\den5.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\den5_1.jpg",
+      "PackagePath": "staticwebassets\\images\\den5_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\den5_2.jpg",
+      "PackagePath": "staticwebassets\\images\\den5_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho1.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho1_2.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho1_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho2.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho2_1.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho2_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho2_2.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho2_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho3.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho3_1.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho3_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho3_2.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho3_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho4.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho4_1.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho4_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho4_2.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho4_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho5.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho5.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\dongho5_1.jpg",
+      "PackagePath": "staticwebassets\\images\\dongho5_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ghean1.jpg",
+      "PackagePath": "staticwebassets\\images\\ghean1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ghean1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\ghean1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ghean1_2.jpg",
+      "PackagePath": "staticwebassets\\images\\ghean1_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ghean2.jpg",
+      "PackagePath": "staticwebassets\\images\\ghean2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ghean2_1.jpg",
+      "PackagePath": "staticwebassets\\images\\ghean2_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ghean3.jpg",
+      "PackagePath": "staticwebassets\\images\\ghean3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ghean3_1.jpg",
+      "PackagePath": "staticwebassets\\images\\ghean3_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ghean4.jpg",
+      "PackagePath": "staticwebassets\\images\\ghean4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ghean4_1.jpg",
+      "PackagePath": "staticwebassets\\images\\ghean4_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ghean4_2.jpg",
+      "PackagePath": "staticwebassets\\images\\ghean4_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\ghean5.jpg",
+      "PackagePath": "staticwebassets\\images\\ghean5.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu1.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu1_2.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu1_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu2.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu2_1.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu2_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu3.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu3_1.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu3_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu3_2.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu3_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu4.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu4_1.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu4_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu5.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu5.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\giuongngu5_1.jpg",
+      "PackagePath": "staticwebassets\\images\\giuongngu5_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong1.jpg",
+      "PackagePath": "staticwebassets\\images\\guong1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\guong1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong1_2.jpg",
+      "PackagePath": "staticwebassets\\images\\guong1_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong2.jpg",
+      "PackagePath": "staticwebassets\\images\\guong2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong2_1.jpg",
+      "PackagePath": "staticwebassets\\images\\guong2_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong2_2.jpg",
+      "PackagePath": "staticwebassets\\images\\guong2_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong3.jpg",
+      "PackagePath": "staticwebassets\\images\\guong3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong3_1.jpg",
+      "PackagePath": "staticwebassets\\images\\guong3_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong3_2.jpg",
+      "PackagePath": "staticwebassets\\images\\guong3_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong4.jpg",
+      "PackagePath": "staticwebassets\\images\\guong4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong4_1.jpg",
+      "PackagePath": "staticwebassets\\images\\guong4_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong4_2.jpg",
+      "PackagePath": "staticwebassets\\images\\guong4_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong5.jpg",
+      "PackagePath": "staticwebassets\\images\\guong5.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong5_1.jpg",
+      "PackagePath": "staticwebassets\\images\\guong5_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\guong5_2.jpg",
+      "PackagePath": "staticwebassets\\images\\guong5_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\login.jpg",
+      "PackagePath": "staticwebassets\\images\\login.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\slide1.jpg",
+      "PackagePath": "staticwebassets\\images\\slide1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\slide2.jpg",
+      "PackagePath": "staticwebassets\\images\\slide2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\slide3.jpg",
+      "PackagePath": "staticwebassets\\images\\slide3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\slide4.jpg",
+      "PackagePath": "staticwebassets\\images\\slide4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\sofa1.jpg",
+      "PackagePath": "staticwebassets\\images\\sofa1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\sofa1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\sofa1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\sofa1_2.jpg",
+      "PackagePath": "staticwebassets\\images\\sofa1_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\sofa2.jpg",
+      "PackagePath": "staticwebassets\\images\\sofa2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\sofa2_1.jpg",
+      "PackagePath": "staticwebassets\\images\\sofa2_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\sofa3.jpg",
+      "PackagePath": "staticwebassets\\images\\sofa3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\sofa3_1.jpg",
+      "PackagePath": "staticwebassets\\images\\sofa3_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\sofa3_2.jpg",
+      "PackagePath": "staticwebassets\\images\\sofa3_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\sofa4.jpg",
+      "PackagePath": "staticwebassets\\images\\sofa4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\sofa4_1.jpg",
+      "PackagePath": "staticwebassets\\images\\sofa4_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\sofa5.jpg",
+      "PackagePath": "staticwebassets\\images\\sofa5.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tham1.jpg",
+      "PackagePath": "staticwebassets\\images\\tham1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tham1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tham1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tham2.jpg",
+      "PackagePath": "staticwebassets\\images\\tham2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tham2_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tham2_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tham3.jpg",
+      "PackagePath": "staticwebassets\\images\\tham3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tham3_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tham3_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tham4.jpg",
+      "PackagePath": "staticwebassets\\images\\tham4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tham4_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tham4_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tham4_2.jpg",
+      "PackagePath": "staticwebassets\\images\\tham4_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tham5.jpg",
+      "PackagePath": "staticwebassets\\images\\tham5.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tham5_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tham5_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tuao1.jpg",
+      "PackagePath": "staticwebassets\\images\\tuao1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tuao1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tuao1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tuao1_2.jpg",
+      "PackagePath": "staticwebassets\\images\\tuao1_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tuao2.jpg",
+      "PackagePath": "staticwebassets\\images\\tuao2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tuao2_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tuao2_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tuao3.jpg",
+      "PackagePath": "staticwebassets\\images\\tuao3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tuao3_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tuao3_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tuao4.jpg",
+      "PackagePath": "staticwebassets\\images\\tuao4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tuao4_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tuao4_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tugiay1.jpg",
+      "PackagePath": "staticwebassets\\images\\tugiay1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tugiay1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tugiay1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tugiay1_2.jpg",
+      "PackagePath": "staticwebassets\\images\\tugiay1_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tugiay2.jpg",
+      "PackagePath": "staticwebassets\\images\\tugiay2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tugiay2_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tugiay2_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tugiay2_2.jpg",
+      "PackagePath": "staticwebassets\\images\\tugiay2_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tugiay3.jpg",
+      "PackagePath": "staticwebassets\\images\\tugiay3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tugiay3_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tugiay3_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tugiay3_2.jpg",
+      "PackagePath": "staticwebassets\\images\\tugiay3_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv1.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv1_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv1_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv2.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv2_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv2_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv2_2.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv2_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv3.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv3.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv3_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv3_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv3_2.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv3_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv4.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv4.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv4_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv4_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv4_2.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv4_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv5.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv5.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv5_1.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv5_1.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\images\\tutv5_2.jpg",
+      "PackagePath": "staticwebassets\\images\\tutv5_2.jpg"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.js"
+    },
+    {
+      "Id": "D:\\USE\\DamMay\\NoiThat\\NoiThat\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.NoiThat.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.NoiThat.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.build.NoiThat.props",
+      "PackagePath": "build\\NoiThat.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.NoiThat.props",
+      "PackagePath": "buildMultiTargeting\\NoiThat.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.buildTransitive.NoiThat.props",
+      "PackagePath": "buildTransitive\\NoiThat.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

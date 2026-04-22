@@ -1,0 +1,88 @@
+﻿@{
+    ViewData["Title"] = "Đăng ký tài khoản";
+}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="card shadow-lg border-0 rounded-lg mt-5">
+                <div class="card-header bg-dark text-white text-center py-4">
+                    <h3 class="font-weight-light my-2 text-uppercase fw-bold">Đăng ký thành viên</h3>
+                </div>
+                <div class="card-body p-5">
+
+                    @if (ViewBag.Error != null)
+                    {
+                        <div class="alert alert-danger text-center fw-bold" role="alert">
+                            @ViewBag.Error
+                        </div>
+                    }
+
+                    <form asp-controller="Account" asp-action="Register" method="post">
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <div class="form-floating mb-3 mb-md-0">
+                                    <input type="text" class="form-control" id="inputUsername" name="tenDangNhap" placeholder="Tên đăng nhập" required />
+                                    <label for="inputUsername">Tên đăng nhập *</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="inputHoTen" name="hoTen" placeholder="Họ và tên" required />
+                                    <label for="inputHoTen">Họ và tên đầy đủ *</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <div class="form-floating mb-3 mb-md-0">
+                                    <input type="password" class="form-control" id="inputPassword" name="matKhau" placeholder="Mật khẩu" required />
+                                    <label for="inputPassword">Mật khẩu *</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="password" class="form-control" id="inputConfirmPassword" name="xacNhanMatKhau" placeholder="Xác nhận mật khẩu" required />
+                                    <label for="inputConfirmPassword">Xác nhận mật khẩu *</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <div class="form-floating mb-3 mb-md-0">
+                                    <input type="email" class="form-control" id="inputEmail" name="email" placeholder="Email" />
+                                    <label for="inputEmail">Địa chỉ Email</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="inputPhone" name="soDienThoai" placeholder="Số điện thoại" />
+                                    <label for="inputPhone">Số điện thoại</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 mb-0">
+                            <button type="submit" class="btn btn-dark w-100 py-3 text-uppercase fw-bold shadow-sm">Tạo tài khoản</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="card-footer text-center py-3 bg-light">
+                    <div class="small">
+                        <a asp-controller="Account" asp-action="Login" class="text-decoration-none text-dark fw-bold">Đã có tài khoản? Quay lại đăng nhập</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .form-floating > .form-control:focus {
+        border-color: #f06428;
+        box-shadow: 0 0 0 0.25rem rgba(240, 100, 40, 0.25);
+    }
+</style>

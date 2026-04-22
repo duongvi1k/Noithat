@@ -1,0 +1,99 @@
+﻿@model NoiThat.Models.DonHang
+@{
+    ViewData["Title"] = "Chi tiết đơn hàng #" + Model.MaDonHang;
+}
+
+<div class="container my-5">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a asp-action="Orders" class="text-decoration-none text-dark">Đơn mua của tôi</a></li>
+            <li class="breadcrumb-item active text-danger fw-bold">Chi tiết đơn hàng #@Model.MaDonHang</li>
+        </ol>
+    </nav>
+
+    <div class="row mt-4">
+        <div class="col-md-8">
+            <div class="card border-0 shadow-sm mb-4">
+                <div class="card-header bg-white fw-bold py-3 border-bottom-0">
+                    <i class="fa-solid fa-box-open me-2 text-primary"></i> Sản phẩm đã mua
+                </div>
+                <div class="card-body">
+                    @if (Model.ChiTietDonHangs != null && Model.ChiTietDonHangs.Any())
+                    {
+                        foreach (var ct in Model.ChiTietDonHangs)
+                        {
+                            var thanhTien = ct.Gia * ct.SoLuong;
+                            <div class="d-flex align-items-center mb-3 border-bottom pb-3">
+                                @{
+                                    // CHÚ Ý: Giữ nguyên ct.SanPham như cũ
+                                    string hinhAnh = ct.SanPham?.HinhAnh ?? "";
+                                    string duongDan = string.IsNullOrEmpty(hinhAnh) ? "https://dummyimage.com/70x70/cccccc/000000.png&text=No+Image" : "/images/" + hinhAnh;
+                                }
+                                <img src="@duongDan" class="rounded border" width="75" height="75" style="object-fit: cover;" alt="Ảnh SP">
+
+                                <div class="ms-3 flex-grow-1">
+                                    <h6 class="mb-1 fw-bold">@(ct.SanPham != null ? ct.SanPham.TenSanPham : "Sản phẩm không xác định")</h6>
+                                    <small class="text-muted">Đơn giá: @ct.Gia.ToString("N0") đ &nbsp;|&nbsp; Số lượng: @ct.SoLuong</small>
+                                </div>
+                                <div class="text-end ms-3">
+                                    <span class="text-danger fw-bold">@thanhTien.ToString("N0") đ</span>
+                                </div>
+                            </div>
+                        }
+                    }
+                    <div class="text-end mt-3">
+                        <h5 class="mb-0 text-dark">Tổng cộng: <span class="text-danger fw-bold fs-4 ms-2">@Model.TongTien.ToString("N0") VNĐ</span></h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card border-0 shadow-sm mb-4">
+                <div class="card-header bg-white fw-bold py-3 border-bottom-0">
+                    <i class="fa-solid fa-clipboard-list me-2 text-info"></i> Tình trạng đơn hàng
+                </div>
+                <div class="card-body bg-light rounded-bottom">
+                    <p class="mb-2">
+                        <strong>Trạng thái:</strong>
+                        <span class="badge bg-success ms-1 p-2 fs-6">
+                            @(Model.MaTrangThaiDonHangNavigation != null ? Model.MaTrangThaiDonHangNavigation.TenTrangThai : "Chưa xác định")
+                        </span>
+                    </p>
+
+                    <p class="mb-2">
+                        <strong>Thanh toán:</strong>
+                        @if (Model.MaTrangThaiThanhToan == 2)
+                        {
+                            <span class="badge bg-success ms-1"><i class="fa-solid fa-check me-1"></i>Đã TT</span>
+                        }
+                        else if (Model.MaTrangThaiThanhToan == 3)
+                        {
+                            <span class="badge bg-secondary ms-1">Đã hoàn tiền</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-danger ms-1">Chưa TT</span>
+                        }
+                    </p>
+
+                    <p class="mb-2"><strong>Mã đơn hàng:</strong> #@Model.MaDonHang</p>
+                    <p class="mb-0"><strong>Ngày đặt:</strong> @(Model.NgayDat.HasValue ? Model.NgayDat.Value.ToString("dd/MM/yyyy HH:mm") : "Không xác định")</p>
+                </div>
+            </div>
+
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-white fw-bold py-3 border-bottom-0">
+                    <i class="fa-solid fa-location-dot me-2 text-danger"></i> Thông tin nhận hàng
+                </div>
+                <div class="card-body">
+                    <p class="mb-2"><strong>Người nhận:</strong> @(Model.MaNguoiDungNavigation != null ? (Model.MaNguoiDungNavigation.HoTen ?? Model.MaNguoiDungNavigation.TenDangNhap) : "Không xác định")</p>
+                    <p class="mb-2"><strong>Điện thoại:</strong> @(Model.MaNguoiDungNavigation != null ? Model.MaNguoiDungNavigation.SoDienThoai : "Không xác định")</p>
+                    <p class="mb-0"><strong>Địa chỉ:</strong> @Model.DiaChiGiaoHang</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

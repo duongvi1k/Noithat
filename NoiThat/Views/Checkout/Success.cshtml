@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "Thông Báo Đơn Hàng";
+    // Kiểm tra xem thông báo có chứa từ "lỗi" hoặc "hủy" không để đổi màu giao diện
+    bool isError = ViewBag.Message != null && (ViewBag.Message.Contains("lỗi") || ViewBag.Message.Contains("hủy"));
+}
+
+<div class="container text-center py-5 mt-5 mb-5">
+    <div class="mb-4">
+        @if (isError)
+        {
+            <i class="fa-solid fa-circle-xmark text-danger" style="font-size: 100px;"></i>
+        }
+        else
+        {
+            <i class="fa-solid fa-circle-check text-success" style="font-size: 100px;"></i>
+        }
+    </div>
+
+    @if (isError)
+    {
+        <h2 class="fw-bold text-danger mb-3">Thanh Toán Chưa Hoàn Tất!</h2>
+        <p class="text-secondary fs-5">@ViewBag.Message</p>
+        <p class="text-secondary mb-5">Vui lòng thử đặt hàng lại hoặc chọn phương thức thanh toán khác.</p>
+    }
+    else
+    {
+        <h2 class="fw-bold text-success mb-3">Đặt Hàng Thành Công!</h2>
+
+        @if (ViewBag.Message != null)
+        {
+            <div class="alert alert-success d-inline-block mb-3">@ViewBag.Message</div>
+        }
+
+        <p class="text-secondary fs-5">Cảm ơn bạn đã tin tưởng và mua sắm tại cửa hàng Nội Thất của chúng tôi.</p>
+        <p class="text-secondary mb-5">Đơn hàng của bạn đã được ghi nhận vào hệ thống và sẽ được xử lý trong thời gian sớm nhất.</p>
+    }
+
+    <div>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-primary px-4 py-2 shadow-sm">
+            <i class="fa-solid fa-house me-2"></i> Quay lại trang chủ
+        </a>
+    </div>
+</div>
